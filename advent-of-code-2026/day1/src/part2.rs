@@ -19,5 +19,5 @@ pub fn run(input: String) {
         .map(|n| n.parse::<usize>().unwrap())
         .product::<usize>();
 
-    println!("The three most common IDs multiplied are equal to {res}.")
+    println!("The three least common IDs multiplied are equal to {res}.")
 }
