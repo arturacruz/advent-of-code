@@ -1,4 +1,4 @@
-use std::{fs, ops::{Add, Sub}};
+use std::{fs, ops::{Add, Div, Sub}};
 
 pub enum InputType {
     Input, Test
@@ -59,6 +59,14 @@ impl Add for Vec2 {
     
     fn add(self, rhs: Self) -> Self::Output {
         Self::new(self.x + rhs.x, self.y + rhs.y)
+    }
+}
+
+impl Div<isize> for Vec2 {
+    type Output = Self;
+
+    fn div(self, rhs: isize) -> Self::Output {
+        Self::new(self.x / rhs, self.y / rhs)
     }
 }
 
